@@ -1,0 +1,8 @@
+# Build products.
+.build/
+# Finished apps.
+dist/
+# Finder metadata.
+.DS_Store
+# Cloudflare tooling state.
+.wrangler/

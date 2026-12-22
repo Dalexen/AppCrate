@@ -1,0 +1,122 @@
+<!-- Use the modern HTML standard. -->
+<!DOCTYPE html>
+<!-- The page is in English. -->
+<html lang="en">
+<!-- Information about the page. -->
+<head>
+  <!-- Support every written language and symbol. -->
+  <meta charset="utf-8">
+  <!-- Fit the width of phones. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The tab's title. -->
+  <title>AppCrate: turn Mac apps into one installer</title>
+  <!-- The summary shown by search engines. -->
+  <meta name="description" content="Drag in .app files and get a .pkg that installs them all. Free, open source and native to Apple silicon and Intel Macs.">
+  <!-- The title used when the link is shared. -->
+  <meta property="og:title" content="AppCrate">
+  <!-- The summary used when the link is shared. -->
+  <meta property="og:description" content="Turn Mac apps into one installer.">
+  <!-- The picture used when the link is shared. -->
+  <meta property="og:image" content="https://appcrate.pages.dev/screenshot.jpg">
+  <!-- Tell the browser both colour schemes are supported. -->
+  <meta name="color-scheme" content="light dark">
+  <!-- The tab's icon. -->
+  <link rel="icon" href="icon.png">
+  <!-- The page's styles. -->
+  <link rel="stylesheet" href="style.css">
+<!-- End of the page's information. -->
+</head>
+<!-- The visible page. -->
+<body>
+  <!-- The bar at the top. -->
+  <header>
+    <!-- The app's icon and name. -->
+    <span class="brand"><img src="icon.png" alt="" width="36" height="36">AppCrate</span>
+    <!-- A link to the source code. -->
+    <a href="https://github.com/Dalexen/AppCrate">Source on GitHub</a>
+  <!-- End of the top bar. -->
+  </header>
+  <!-- The main content. -->
+  <main>
+    <!-- The introduction and downloads. -->
+    <section class="hero">
+      <!-- The main heading. -->
+      <h1>Drag in apps. Get one installer.</h1>
+      <!-- What the app does. -->
+      <p class="lead">AppCrate packs the Mac apps you choose into a single .pkg, ready to set up another Mac.</p>
+      <!-- The main download, which suits every Mac. -->
+      <a class="button" href="https://github.com/Dalexen/AppCrate/releases/latest/download/AppCrate-universal.zip">Download for Mac</a>
+      <!-- Smaller downloads for one kind of processor. -->
+      <p class="alternatives">Or get only the
+        <!-- The Apple silicon download. -->
+        <a href="https://github.com/Dalexen/AppCrate/releases/latest/download/AppCrate-apple-silicon.zip">Apple silicon</a> or
+        <!-- The Intel download. -->
+        <a href="https://github.com/Dalexen/AppCrate/releases/latest/download/AppCrate-intel.zip">Intel</a> version. Needs macOS 13 or later.</p>
+    <!-- End of the introduction. -->
+    </section>
+    <!-- A picture of the app. -->
+    <img class="shot" src="screenshot.jpg" width="920" height="620" alt="The AppCrate window with three apps on the left and package settings on the right.">
+    <!-- What happens to the apps. -->
+    <section class="columns">
+      <!-- The section's heading. -->
+      <h2>What ends up in the package</h2>
+      <!-- The list of facts. -->
+      <dl>
+        <!-- How apps are copied. -->
+        <div><dt>Your apps, unchanged</dt><dd>Each app is copied whole, so its developer signature stays valid.</dd></div>
+        <!-- How choices work. -->
+        <div><dt>A choice for each app</dt><dd>People can untick the apps they don’t want, or you can turn that off.</dd></div>
+        <!-- How compatibility is handled. -->
+        <div><dt>The right requirements</dt><dd>The installer checks the macOS version and processor your apps need.</dd></div>
+        <!-- How versions are handled. -->
+        <div><dt>Protection for newer copies</dt><dd>An older app won’t replace a newer one unless you allow it.</dd></div>
+      <!-- End of the list. -->
+      </dl>
+    <!-- End of the section. -->
+    </section>
+    <!-- Details about the app itself. -->
+    <section class="columns">
+      <!-- The section's heading. -->
+      <h2>Made for the Mac</h2>
+      <!-- The section's text. -->
+      <div>
+        <!-- How it is made. -->
+        <p>AppCrate is written in Swift and SwiftUI. It uses Liquid Glass on macOS 26 and standard translucent panels on earlier versions.</p>
+        <!-- How packages are made. -->
+        <p>Packages are built on your Mac with Apple’s own tools. If you have a Developer ID Installer certificate, AppCrate can sign with it.</p>
+      <!-- End of the text. -->
+      </div>
+    <!-- End of the section. -->
+    </section>
+    <!-- Help with the first launch. -->
+    <section class="columns" id="first-launch">
+      <!-- The section's heading. -->
+      <h2>Opening it the first time</h2>
+      <!-- The section's text. -->
+      <div>
+        <!-- Why macOS shows a warning. -->
+        <p>AppCrate isn’t notarized by Apple, so macOS blocks it at first. If you’re happy to run it:</p>
+        <!-- The steps, in order. -->
+        <ol>
+          <!-- Step one. -->
+          <li>Unzip the download and move AppCrate to Applications.</li>
+          <!-- Step two. -->
+          <li>Open AppCrate, then close the warning.</li>
+          <!-- Step three. -->
+          <li>Go to System Settings, then Privacy &amp; Security, and choose Open Anyway.</li>
+        <!-- End of the steps. -->
+        </ol>
+        <!-- An alternative for cautious readers. -->
+        <p>You can also <a href="https://github.com/Dalexen/AppCrate#build-it-yourself">build it yourself</a> from the source.</p>
+      <!-- End of the text. -->
+      </div>
+    <!-- End of the section. -->
+    </section>
+  <!-- End of the main content. -->
+  </main>
+  <!-- The bottom of the page. -->
+  <footer>Free and open source under the MIT License.</footer>
+<!-- End of the visible page. -->
+</body>
+<!-- End of the document. -->
+</html>

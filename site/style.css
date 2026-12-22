@@ -1,0 +1,186 @@
+/* style.css: the look of the AppCrate website. */
+
+/* Colours for light mode, taken from the app icon. */
+:root {
+  --page: #fff6ec; /* The page background. */
+  --ink: #3b1a07; /* The main text. */
+  --quiet: #7a543c; /* Supporting text. */
+  --line: #ecd5bf; /* Dividing lines. */
+  --action: #a8480a; /* Buttons and links. */
+  --on-action: #ffffff; /* Text on buttons. */
+}
+
+/* Colours for dark mode. */
+@media (prefers-color-scheme: dark) {
+  /* Replace each colour above. */
+  :root {
+    --page: #21120a; /* The page background. */
+    --ink: #ffeedd; /* The main text. */
+    --quiet: #cfab91; /* Supporting text. */
+    --line: #47291a; /* Dividing lines. */
+    --action: #ff9a4d; /* Buttons and links. */
+    --on-action: #2b1305; /* Text on buttons. */
+  }
+}
+
+/* Make sizes include padding and borders. */
+* { box-sizing: border-box; }
+
+/* The whole page. */
+body {
+  margin: 0 auto; /* Centre the content. */
+  max-width: 1080px; /* Keep lines readable on wide screens. */
+  padding: 0 24px; /* Keep text off the screen edges. */
+  background: var(--page); /* Fill the background. */
+  color: var(--ink); /* Set the text colour. */
+  font: 18px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; /* Use the system font. */
+}
+
+/* Links in text. */
+a {
+  color: var(--action); /* Make links stand out. */
+  text-underline-offset: 3px; /* Separate the underline from the letters. */
+}
+
+/* Show keyboard focus clearly. */
+a:focus-visible {
+  outline: 3px solid var(--action); /* Draw a visible ring. */
+  outline-offset: 4px; /* Keep the ring clear of the text. */
+}
+
+/* The top bar. */
+header {
+  display: flex; /* Put the items in a row. */
+  flex-wrap: wrap; /* Allow a second row on tiny screens. */
+  gap: 8px 24px; /* Space the items. */
+  align-items: center; /* Line them up. */
+  justify-content: space-between; /* Push them to each side. */
+  padding: 24px 0; /* Add space above and below. */
+}
+
+/* The icon and name. */
+.brand {
+  display: flex; /* Put them in a row. */
+  align-items: center; /* Line them up. */
+  gap: 10px; /* Space them. */
+  font-weight: 650; /* Make the name bold. */
+}
+
+/* The introduction. */
+.hero {
+  padding: 56px 0 48px; /* Add generous space. */
+}
+
+/* The main heading. */
+h1 {
+  max-width: 13ch; /* Break it into short lines. */
+  margin: 0; /* Remove the default space. */
+  font-size: clamp(2.6rem, 8vw, 5.4rem); /* Scale with the screen. */
+  font-weight: 750; /* Make it heavy. */
+  line-height: 1; /* Keep the lines close. */
+  letter-spacing: -0.035em; /* Tighten large letters. */
+  text-wrap: balance; /* Even out the lines. */
+}
+
+/* The sentence below the heading. */
+.lead {
+  max-width: 34em; /* Keep it readable. */
+  margin: 24px 0 32px; /* Space it from its neighbours. */
+  font-size: 1.25rem; /* Make it larger than body text. */
+}
+
+/* The download button. */
+.button {
+  display: inline-block; /* Allow padding. */
+  padding: 14px 28px; /* Make it easy to press. */
+  border-radius: 999px; /* Round the ends. */
+  background: var(--action); /* Fill it with colour. */
+  color: var(--on-action); /* Keep the text readable. */
+  font-weight: 650; /* Make the text bold. */
+  text-decoration: none; /* Remove the underline. */
+}
+
+/* The button under the pointer. */
+.button:hover {
+  filter: brightness(1.1); /* Lighten it slightly. */
+}
+
+/* The links to the smaller downloads. */
+.alternatives {
+  margin: 16px 0 0; /* Sit close to the button. */
+  color: var(--quiet); /* Make them less prominent. */
+  font-size: 1rem; /* Make them smaller. */
+}
+
+/* The picture of the app. */
+.shot {
+  display: block; /* Remove the gap below. */
+  width: 100%; /* Shrink on small screens. */
+  max-width: 920px; /* Never stretch beyond its real size. */
+  height: auto; /* Keep its proportions. */
+  margin: 0 auto 72px; /* Centre it. */
+  border-radius: 12px; /* Match the window's corners. */
+  box-shadow: 0 24px 60px rgb(90 38 8 / 28%); /* Lift it off the page. */
+}
+
+/* A heading beside its text. */
+.columns {
+  display: grid; /* Use a grid. */
+  grid-template-columns: 1fr 2fr; /* Give the text more room. */
+  gap: 24px 48px; /* Space the columns. */
+  padding: 48px 0; /* Space the sections. */
+  border-top: 1px solid var(--line); /* Divide the sections. */
+}
+
+/* Section headings. */
+h2 {
+  margin: 0; /* Remove the default space. */
+  font-size: 1.6rem; /* Set the size. */
+  line-height: 1.2; /* Keep the lines close. */
+  letter-spacing: -0.015em; /* Tighten the letters slightly. */
+  text-wrap: balance; /* Even out the lines. */
+}
+
+/* The list of facts. */
+dl {
+  display: grid; /* Use a grid. */
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); /* Fit as many columns as possible. */
+  gap: 28px 40px; /* Space the facts. */
+  margin: 0; /* Remove the default space. */
+}
+
+/* The name of a fact. */
+dt {
+  font-weight: 650; /* Make it bold. */
+}
+
+/* The explanation of a fact. */
+dd {
+  margin: 4px 0 0; /* Sit close to the name. */
+  color: var(--quiet); /* Make it less prominent. */
+}
+
+/* Paragraphs and steps in a section. */
+.columns p, .columns ol {
+  max-width: 38em; /* Keep them readable. */
+  margin: 0 0 16px; /* Space them evenly. */
+}
+
+/* The numbered steps. */
+ol {
+  padding-left: 1.3em; /* Leave room for the numbers. */
+}
+
+/* The bottom of the page. */
+footer {
+  padding: 32px 0 56px; /* Add space. */
+  border-top: 1px solid var(--line); /* Divide it from the content. */
+  color: var(--quiet); /* Make it less prominent. */
+  font-size: 1rem; /* Make it smaller. */
+}
+
+/* Changes for narrow screens. */
+@media (max-width: 720px) {
+  .hero { padding: 32px 0 40px; } /* Use less space. */
+  .columns { grid-template-columns: 1fr; } /* Stack headings above text. */
+}

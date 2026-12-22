@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- The app tile dropping into the crate. -->
+  <rect fill="#5a2608" x="392" y="230" width="240" height="240" rx="56"/>
+  <!-- The arrowhead showing the direction. -->
+  <path fill="#5a2608" d="M400 526h224a18 18 0 0 1 13 31L525 660a19 19 0 0 1-26 0L387 557a18 18 0 0 1 13-31z"/>
+</svg>

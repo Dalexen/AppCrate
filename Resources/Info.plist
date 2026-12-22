@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- An XML text file. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"> <!-- The property list format. -->
+<plist version="1.0"> <!-- The start of the settings. -->
+<dict>
+	<!-- The program inside Contents/MacOS. -->
+	<key>CFBundleExecutable</key><string>AppCrate</string>
+	<!-- The app's unique identifier. -->
+	<key>CFBundleIdentifier</key><string>dev.pages.appcrate</string>
+	<!-- The name shown in the menu bar. -->
+	<key>CFBundleName</key><string>AppCrate</string>
+	<!-- The icon file used by older systems. -->
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<!-- The layered icon used by macOS 26. -->
+	<key>CFBundleIconName</key><string>AppIcon</string>
+	<!-- Marks this bundle as an application. -->
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<!-- The public version, replaced by the build script. -->
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<!-- The build number. -->
+	<key>CFBundleVersion</key><string>1</string>
+	<!-- The oldest macOS release supported. -->
+	<key>LSMinimumSystemVersion</key><string>13.0</string>
+	<!-- The App Store category. -->
+	<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+	<!-- Draw sharply on Retina displays. -->
+	<key>NSHighResolutionCapable</key><true/>
+	<!-- The copyright line in the About window. -->
+	<key>NSHumanReadableCopyright</key><string>Released under the MIT License.</string>
+	<!-- Accept apps dropped on the Dock icon. -->
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<!-- The name of the file type. -->
+			<key>CFBundleTypeName</key><string>Application</string>
+			<!-- AppCrate reads apps but never edits them. -->
+			<key>CFBundleTypeRole</key><string>Viewer</string>
+			<!-- Never become the default way to open an app. -->
+			<key>LSHandlerRank</key><string>None</string>
+			<!-- The system's identifier for .app bundles. -->
+			<key>LSItemContentTypes</key><array><string>com.apple.application-bundle</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>
